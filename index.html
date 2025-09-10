@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Curriculum Vitae — Alya Nur Kinasih</title>
+  <meta name="description" content="Curriculum Vitae sederhana dan modern." />
+  <style>
+    :root{
+      --bg:#0b0f14;
+      --card:#111723;
+      --muted:#9bb0c1;
+      --text:#e6eef5;
+      --accent:#46a6ff;
+      --border:#213040;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;font-family:system-ui,Segoe UI,Roboto,Ubuntu,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
+    header{position:sticky;top:0;z-index:50;background:rgba(11,15,20,.8);backdrop-filter:blur(8px);border-bottom:1px solid var(--border)}
+    .container{max-width:1000px;margin:auto;padding:0 20px}
+    .nav{display:flex;align-items:center;justify-content:space-between;padding:12px 0}
+    .brand{display:flex;gap:12px;align-items:center;font-weight:700}
+    .nav ul{display:flex;gap:14px;list-style:none;margin:0;padding:0}
+    .nav a{
+      display:block;
+      padding:8px 12px;
+      border-radius:12px;
+      color:var(--muted);
+      cursor:default;           /* tidak bisa diklik */
+      pointer-events:none;      /* nonaktif */
+      text-decoration:none;
+    }
+
+    .hero{display:grid;grid-template-columns:1fr;gap:18px;padding:32px 0 10px;text-align:center}
+    .hero img{width:150px;height:150px;border-radius:50%;object-fit:cover;border:3px solid var(--accent);margin:auto}
+    .tag{display:inline-flex;gap:8px;align-items:center;font-size:12px;color:var(--muted);border:1px solid var(--border);padding:6px 10px;border-radius:999px;margin-top:12px}
+    h1{font-size:32px;line-height:1.2;margin:12px 0 6px}
+    .subtitle{color:var(--muted);margin:0}
+
+    .card{background:linear-gradient(180deg, rgba(255,255,255,.02), rgba(255,255,255,.01));border:1px solid var(--border);border-radius:18px;padding:18px;margin:20px 0}
+    .footer{display:flex;gap:10px;flex-wrap:wrap;align-items:center;justify-content:space-between;border-top:1px solid var(--border);margin-top:24px;padding:18px 0 36px;color:var(--muted)}
+    .btn{display:inline-flex;gap:8px;align-items:center;background:var(--accent);color:#001325;border:none;padding:10px 14px;border-radius:12px;font-weight:600;cursor:pointer}
+    .btn.secondary{background:transparent;color:var(--text);border:1px solid var(--border)}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="brand">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M12 2l3 7h7l-5.5 4 2.5 7-7-4-7 4 2.5-7L2 9h7l3-7z" fill="currentColor"/></svg>
+        <span>Curriculum Vitae</span>
+      </div>
+      <nav>
+        <ul>
+          <li><a>Identitas</a></li>
+          <li><a>Profil</a></li>
+          <li><a>Pengalaman</a></li>
+          <li><a>Hobi/Minat</a></li>
+          <li><a>Skill</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <!-- Foto profil -->
+      <img src="alya.jpg" alt="Foto Profil">
+      <span class="tag">Terbuka untuk kesempatan magang, freelance, maupun kolaborasi yang dapat mengembangkan kemampuan saya di bidang IT dan desain.</span>
+      <h1>ALYA NUR KINASIH</h1>
+      <p class="subtitle">Pelajar SMK • Banjarnegara, Indonesia</p>
+      <p class="muted">Pelajar yang antusias di bidang teknologi informasi, khususnya web dan desain grafis. Terbiasa menggunakan HTML, CSS, serta aplikasi desain sederhana. Memiliki semangat belajar tinggi, komunikatif, dan kreatif.</p>
+    </section>
+
+    <section class="card">
+      <h2>Identitas</h2>
+      <p>Nama: Alya Nur Kinasih <br> TTL: Purbalingga, 16 Juli 2009 <br> Alamat: Jawa Tengah, Banjarnegara, Wanadadi, Kasilib 01/01.</p>
+    </section>
+
+    <section class="card">
+      <h2>Profil</h2>
+      <p>Saya adalah seorang pelajar SMK dengan minat besar pada bidang Teknologi Informasi, khususnya desain web dan pengembangan konten kreatif. Saya suka belajar hal baru, mudah beradaptasi, dan memiliki semangat tinggi dalam mengembangkan kemampuan di bidang desain grafis maupun pemrograman dasar.</p>
+    </section>
+
+    <section class="card">
+      <h2>Pengalaman</h2>
+      <li><b>Freelance Desain Logo</b></li>
+      <p>Membuat logo sederhana untuk teman/organisasi sekolah dengan aplikasi Canva.</p>
+      <li><b>Proyek Sekolah: Desain Web</b></li>
+      <p>Ikut serta dalam pembuatan website sederhana untuk tugas sekolah menggunakan HTML, CSS, dan Bootstrap.</p>
+      <li><b>Menulis Cerita Online</b></li>
+      <p>Aktif menulis cerita kreatif di platform digital sebagai media ekspresi.</p>
+      
+
+    </section>
+
+    <section class="card">
+      <h2>Hobi & Minat</h2>
+      <li>Menulis cerita & artikel kreatif</li>
+      <li>Membaca novel & komik</li>
+      <li>Desain grafis dengan Canva</li>
+      <li>Mendesain layout web sederhana</li>
+    </section>
+
+    <section class="card">
+      <h2>Skill</h2>
+      <li><b>Teknis</b></li>
+      <ul>Microsoft Office (Word, Excel, PowerPoint)</ul>
+      <ul>HTML, CSS, dasar JavaScript</ul>
+      <ul>Canva (desain grafis, presentasi, logo)</ul>
+      <li><b>Non-Teknis</b></li>
+      <ul>Public Speaking</ul>
+      <ul>Kreatif dalam menulis & mendesain</ul>
+      <ul>Kerja tim & komunikasi</ul>
+    </section>
+
+    <div class="footer">
+      <span>© <span id="year"></span> Alya Nur Kinasih • Dibuat pada 3 Sep 2025</span>
+      <div>
+        <button class="btn secondary" onclick="window.print()">🖨️ Cetak</button>
+      </div>
+    </div>
+  </main>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
